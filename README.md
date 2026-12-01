@@ -1,4 +1,4 @@
-, placeholders, 
+, 
 
 Primary and Action Colors Logo Dark Gold – #A98752 (RGB: 169, 135, 82) Use: Primary buttons, links, highlights
 Dark Gold (Hover) –  (RGB: 143, 114, 67) Use: Button hover state
