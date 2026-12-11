@@ -1,4 +1,4 @@
- Use buttons, links, highlights
+ Us, links, highlights
 Dark Gold (Hover) –  (RGB: 143, 114, 67) Use hover state
 Deep Gold (Active) – #7A5F36 (RGB: 122, 95, 54) Use: Button active or pressed state
 
