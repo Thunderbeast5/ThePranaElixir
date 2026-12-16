@@ -1,5 +1,6 @@
 
-  (Hover) –  (RGB: 143, 114, 67) Use hover state
+  (Hover) –  (RGB: 143, 114, 67) Use 
+ state
 Deep Gold (Active) – #7A5F36 (RGB: 122, 95, 54) Use: Button active or pressed state
 
 Accent and UI Support Colors Warm Sand – #D6C3A3 (RGB: 214, 195, 163) Use: Subtle highlights, badges
