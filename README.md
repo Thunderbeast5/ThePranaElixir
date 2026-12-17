@@ -1,5 +1,4 @@
-
-  (Hover) –  (RGB: 143, 114, 67) Use 
+l
  state
 Deep Gold (Active) – #7A5F36 (RGB: 122, 95, 54) Use: Button active or pressed state
 
