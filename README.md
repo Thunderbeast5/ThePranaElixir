@@ -1,5 +1,4 @@
-l
- state
+
 Deep Gold (Active) – #7A5F36 (RGB: 122, 95, 54) Use: Button active or pressed state
 
 Accent and UI Support Colors Warm Sand – #D6C3A3 (RGB: 214, 195, 163) Use: Subtle highlights, badges
