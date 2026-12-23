@@ -1,4 +1,4 @@
- Gold (Active) – # (RGB: 122, 95, 54) Use: Button active or pressed state
+
 
 Accent and UI Support Colors Warm Sand – #D6C3A3 (RGB: 214, 195, 163) Use: Subtle highlights, badges
 Light Beige Brown – #CBBBAA (RGB: 203, 187, 170) Use: Borders, dividers, outlines
