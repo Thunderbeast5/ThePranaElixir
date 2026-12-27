@@ -17,4 +17,4 @@ firebase deploy --only functions
 .config() depreciation issue after march 
 
 
-firevase fubc fix
+firevase fubc 
