@@ -1,7 +1,7 @@
 
 
     
-  – #l (RGB: 214, 195, 163) Use: Subtle highlights, badges
+: 214, 195, 163) Use: Subtle highlights, badges
 Light Beige Brown – #CBBBAA (RGB: 203, 187, 170) Use: Borders, dividers, outlines
 Clay Brown – #9C7B6A (RGB: 156, 123, 106) Use: Icons, inactive UI elements
 
